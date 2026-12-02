@@ -7,43 +7,6 @@ const projectImageAssets = (projectFolder, fileName) => {
 
 export const projectCards = [
   {
-    id: 10,
-    slug: 'around-the-us',
-    name: 'Around the U.S.',
-    group: 'Featured Projects',
-    description:
-      'A responsive photo gallery where users can build a profile, share places around the country, and interact with other cards.',
-    detailDescription: [
-      'Built as a TripleTen project, Around the U.S. turns a travel photo gallery into an interactive experience. Users can update profile details and a profile picture, add new places, like or unlike cards, remove cards with a confirmation step, and open photos in a full-size preview.',
-      'The app uses modular JavaScript classes to organize cards, popups, profile data, API requests, and form validation. Profile and card changes sync with the TripleTen Around API, while API responses keep the interface current. Responsive layouts and field-level validation support the workflow across screen sizes.'
-    ],
-    highlights: [
-      'Responsive photo gallery with profile and place cards.',
-      'Create and delete cards, like and unlike places, and preview full-size photos.',
-      'Profile and card data synchronized through the TripleTen Around API.',
-      'Reusable JavaScript classes for API requests, cards, popups, and validation.',
-      'Real-time form validation and responsive desktop and mobile layouts.'
-    ],
-    stack: 'JavaScript • HTML • CSS • Webpack • Babel • REST API',
-    cardStack: 'JavaScript • Webpack • REST API',
-    images: [
-      {
-        ...projectImageAssets('aroundtheus', 'aroundtheus_sc1_main.jpg'),
-        alt: 'Around the U.S. gallery with a profile header and a grid of place cards'
-      },
-      {
-        ...projectImageAssets('aroundtheus', 'aroundtheus_2_previewcard.jpg'),
-        alt: 'Around the U.S. full-size photo preview for a place card'
-      },
-      {
-        ...projectImageAssets('aroundtheus', 'aroundtheus_add_modal.jpg'),
-        alt: 'Around the U.S. new-place dialog over the photo gallery'
-      }
-    ],
-    liveHref: 'https://mykeram.github.io/se_project_aroundtheus/',
-    githubHref: 'https://github.com/MykeRam/se_project_aroundtheus'
-  },
-  {
     id: 11,
     slug: 'news-explorer',
     name: 'News Explorer',
@@ -256,6 +219,70 @@ export const projectCards = [
     githubHref: 'https://github.com/MykeRam/Photo-Lab-Finder'
   },
   {
+    id: 2,
+    slug: 'wtwr',
+    name: 'WTWR (What to Wear?)',
+    group: 'Additional Work',
+    description:
+      'A weather-driven React app that recommends clothing from live conditions and supports interactive item previews in a fast, responsive UI.',
+    detailDescription: [
+      'WTWR is a weather-based React app that recommends clothing items based on current conditions. The interface centers on a practical daily-use flow: check the weather, review suggested items, and preview clothing details through modal interactions.',
+      'The project strengthened component-based React structure, state-driven UI, API integration, conditional rendering, and responsive styling using BEM-oriented CSS.'
+    ],
+    highlights: [
+      'Weather-based clothing recommendations',
+      'OpenWeatherMap API integration',
+      'Interactive item preview modals'
+    ],
+    stack:
+      'React • JavaScript (ES6+) • CSS • BEM • Vite • OpenWeatherMap API • Conditional Rendering',
+    cardStack: 'React • JavaScript • API',
+    images: [
+      {
+        ...projectImageAssets('wtwr', 'wtwr-home.png'),
+        alt: 'Screenshot of the WTWR clothing recommendation application'
+      }
+    ],
+    githubHref: 'https://github.com/MykeRam/se_project_react'
+  },
+  {
+    id: 10,
+    slug: 'around-the-us',
+    name: 'Around the U.S.',
+    group: 'Additional Work',
+    description:
+      'A responsive photo gallery where users can build a profile, share places around the country, and interact with other cards.',
+    detailDescription: [
+      'Built as a TripleTen project, Around the U.S. turns a travel photo gallery into an interactive experience. Users can update profile details and a profile picture, add new places, like or unlike cards, remove cards with a confirmation step, and open photos in a full-size preview.',
+      'The app uses modular JavaScript classes to organize cards, popups, profile data, API requests, and form validation. Profile and card changes sync with the TripleTen Around API, while API responses keep the interface current. Responsive layouts and field-level validation support the workflow across screen sizes.'
+    ],
+    highlights: [
+      'Responsive photo gallery with profile and place cards.',
+      'Create and delete cards, like and unlike places, and preview full-size photos.',
+      'Profile and card data synchronized through the TripleTen Around API.',
+      'Reusable JavaScript classes for API requests, cards, popups, and validation.',
+      'Real-time form validation and responsive desktop and mobile layouts.'
+    ],
+    stack: 'JavaScript • HTML • CSS • Webpack • Babel • REST API',
+    cardStack: 'JavaScript • Webpack • REST API',
+    images: [
+      {
+        ...projectImageAssets('aroundtheus', 'aroundtheus_sc1_main.jpg'),
+        alt: 'Around the U.S. gallery with a profile header and a grid of place cards'
+      },
+      {
+        ...projectImageAssets('aroundtheus', 'aroundtheus_2_previewcard.jpg'),
+        alt: 'Around the U.S. full-size photo preview for a place card'
+      },
+      {
+        ...projectImageAssets('aroundtheus', 'aroundtheus_add_modal.jpg'),
+        alt: 'Around the U.S. new-place dialog over the photo gallery'
+      }
+    ],
+    liveHref: 'https://mykeram.github.io/se_project_aroundtheus/',
+    githubHref: 'https://github.com/MykeRam/se_project_aroundtheus'
+  },
+  {
     id: 1,
     slug: 'personal-portfolio',
     name: 'Personal Portfolio',
@@ -299,33 +326,6 @@ export const projectCards = [
     ],
     liveHref: 'https://mykeram.github.io/Mykes-Photog/',
     githubHref: 'https://github.com/MykeRam/Mykes-Photog'
-  },
-  {
-    id: 2,
-    slug: 'wtwr',
-    name: 'WTWR (What to Wear?)',
-    group: 'Additional Work',
-    description:
-      'A weather-driven React app that recommends clothing from live conditions and supports interactive item previews in a fast, responsive UI.',
-    detailDescription: [
-      'WTWR is a weather-based React app that recommends clothing items based on current conditions. The interface centers on a practical daily-use flow: check the weather, review suggested items, and preview clothing details through modal interactions.',
-      'The project strengthened component-based React structure, state-driven UI, API integration, conditional rendering, and responsive styling using BEM-oriented CSS.'
-    ],
-    highlights: [
-      'Weather-based clothing recommendations',
-      'OpenWeatherMap API integration',
-      'Interactive item preview modals'
-    ],
-    stack:
-      'React • JavaScript (ES6+) • CSS • BEM • Vite • OpenWeatherMap API • Conditional Rendering',
-    cardStack: 'React • JavaScript • API',
-    images: [
-      {
-        ...projectImageAssets('wtwr', 'wtwr-home.png'),
-        alt: 'Screenshot of the WTWR clothing recommendation application'
-      }
-    ],
-    githubHref: 'https://github.com/MykeRam/se_project_react'
   },
   {
     id: 4,
@@ -446,6 +446,7 @@ export const projectCards = [
     liveHref: 'https://mykeram.github.io/About-me-TT/',
     githubHref: 'https://github.com/MykeRam/About-me-TT'
   }
+
 ]
 
 export const projectBySlug = new Map(projectCards.map((project) => [project.slug, project]))
