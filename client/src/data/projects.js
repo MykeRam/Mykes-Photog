@@ -446,7 +446,6 @@ export const projectCards = [
     liveHref: 'https://mykeram.github.io/About-me-TT/',
     githubHref: 'https://github.com/MykeRam/About-me-TT'
   }
-
 ]
 
 export const projectBySlug = new Map(projectCards.map((project) => [project.slug, project]))
