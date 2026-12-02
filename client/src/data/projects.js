@@ -7,6 +7,80 @@ const projectImageAssets = (projectFolder, fileName) => {
 
 export const projectCards = [
   {
+    id: 10,
+    slug: 'around-the-us',
+    name: 'Around the U.S.',
+    group: 'Featured Projects',
+    description:
+      'A responsive photo gallery where users can build a profile, share places around the country, and interact with other cards.',
+    detailDescription: [
+      'Built as a TripleTen project, Around the U.S. turns a travel photo gallery into an interactive experience. Users can update profile details and a profile picture, add new places, like or unlike cards, remove cards with a confirmation step, and open photos in a full-size preview.',
+      'The app uses modular JavaScript classes to organize cards, popups, profile data, API requests, and form validation. Profile and card changes sync with the TripleTen Around API, while API responses keep the interface current. Responsive layouts and field-level validation support the workflow across screen sizes.'
+    ],
+    highlights: [
+      'Responsive photo gallery with profile and place cards.',
+      'Create and delete cards, like and unlike places, and preview full-size photos.',
+      'Profile and card data synchronized through the TripleTen Around API.',
+      'Reusable JavaScript classes for API requests, cards, popups, and validation.',
+      'Real-time form validation and responsive desktop and mobile layouts.'
+    ],
+    stack: 'JavaScript • HTML • CSS • Webpack • Babel • REST API',
+    cardStack: 'JavaScript • Webpack • REST API',
+    images: [
+      {
+        ...projectImageAssets('aroundtheus', 'aroundtheus_sc1_main.jpg'),
+        alt: 'Around the U.S. gallery with a profile header and a grid of place cards'
+      },
+      {
+        ...projectImageAssets('aroundtheus', 'aroundtheus_2_previewcard.jpg'),
+        alt: 'Around the U.S. full-size photo preview for a place card'
+      },
+      {
+        ...projectImageAssets('aroundtheus', 'aroundtheus_add_modal.jpg'),
+        alt: 'Around the U.S. new-place dialog over the photo gallery'
+      }
+    ],
+    liveHref: 'https://mykeram.github.io/se_project_aroundtheus/',
+    githubHref: 'https://github.com/MykeRam/se_project_aroundtheus'
+  },
+  {
+    id: 11,
+    slug: 'news-explorer',
+    name: 'News Explorer',
+    group: 'Featured Projects',
+    description:
+      'A deployed full-stack TripleTen final project for searching recent news, creating an account, and saving articles for later.',
+    detailDescription: [
+      'News Explorer brings article search and personal reading lists into one responsive application. Built as a TripleTen final project, it lets visitors search recent English-language stories, open articles at their original sources, and reveal results in manageable batches. Registered users can save articles, remove them later, and review saved stories with keyword summaries.',
+      'The React frontend connects to a Node.js and Express API backed by MongoDB. JWT authentication protects profile and saved-article routes, while ownership checks, request validation, loading and error states, and protected routing support a reliable account workflow.',
+      'The full-stack application is deployed over HTTPS, with the frontend and API hosted on Google Cloud and connected through a configured CORS policy.'
+    ],
+    highlights: [
+      'Search recent English-language articles, browse results, and open original sources.',
+      'Account registration and sign-in with JWT-protected saved articles.',
+      'Protected saved-news route with add, remove, and keyword-summary workflows.',
+      'Express REST API with MongoDB persistence, request validation, and per-user article ownership.',
+      'Responsive desktop, tablet, and mobile layouts with loading, error, and empty states.',
+      'HTTPS deployment of the frontend and backend on Google Cloud.'
+    ],
+    stack:
+      'React 18 • JavaScript • React Router 5 • CSS • Vite • Node.js • Express • MongoDB • JWT • News API • Google Cloud • Nginx • HTTPS',
+    cardStack: 'React • Express • MongoDB • JWT',
+    images: [
+      {
+        ...projectImageAssets('news-explorer', 'News_Explorer_Landing.jpg'),
+        alt: 'News Explorer landing page with the article search form and sign-in navigation'
+      },
+      {
+        ...projectImageAssets('news-explorer', 'stage3_sccc.jpg'),
+        alt: 'News Explorer saved-articles page with the authenticated user’s reading list'
+      }
+    ],
+    liveHref: 'https://news-explorer-mykeram.mooo.com/',
+    githubHref: 'https://github.com/MykeRam/news-explorer-frontend',
+    backendHref: 'https://github.com/MykeRam/news-explorer-backend'
+  },
+  {
     id: 8,
     slug: 'nextstep',
     name: 'NextStep',

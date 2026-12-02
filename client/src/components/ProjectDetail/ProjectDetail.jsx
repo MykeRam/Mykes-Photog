@@ -4,7 +4,7 @@ import { buildHash } from '../../lib/hashRoute'
 import './ProjectDetail.css'
 
 function ProjectLinks({ project }) {
-  if (!project.liveHref && !project.githubHref) return null
+  if (!project.liveHref && !project.githubHref && !project.backendHref) return null
 
   return (
     <div className="project-detail-links" aria-label={`${project.name} links`}>
@@ -28,6 +28,17 @@ function ProjectLinks({ project }) {
           aria-label={`${project.name} GitHub repository (opens in a new tab)`}
         >
           GitHub
+        </a>
+      ) : null}
+      {project.backendHref ? (
+        <a
+          className="project-detail-link"
+          href={project.backendHref}
+          target="_blank"
+          rel="noreferrer"
+          aria-label={`${project.name} backend GitHub repository (opens in a new tab)`}
+        >
+          Backend API
         </a>
       ) : null}
     </div>
