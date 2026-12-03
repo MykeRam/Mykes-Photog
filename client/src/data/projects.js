@@ -224,19 +224,20 @@ export const projectCards = [
     name: 'WTWR (What to Wear?)',
     group: 'Additional Work',
     description:
-      'A weather-driven React app that recommends clothing from live conditions and supports interactive item previews in a fast, responsive UI.',
+      'A full-stack wardrobe app that recommends clothing for current weather and lets users manage garments through a signed-in profile.',
     detailDescription: [
-      'WTWR is a weather-based React app that recommends clothing items based on current conditions. The interface centers on a practical daily-use flow: check the weather, review suggested items, and preview clothing details through modal interactions.',
-      'The project strengthened component-based React structure, state-driven UI, API integration, conditional rendering, and responsive styling using BEM-oriented CSS.'
+      'WTWR combines current conditions from OpenWeatherMap with a clothing catalog. Visitors can switch between Fahrenheit and Celsius, browse garments suited to the weather, and open item previews.',
+      'The React frontend connects to a Node.js and Express REST API backed by MongoDB. Signed-in users can update their profile, add clothing, like or unlike items, and delete garments they own. The API verifies JWTs and enforces ownership on deletion.'
     ],
     highlights: [
-      'Weather-based clothing recommendations',
-      'OpenWeatherMap API integration',
-      'Interactive item preview modals'
+      'Weather-based clothing recommendations with a Fahrenheit and Celsius toggle.',
+      'Account registration, sign-in, and a protected profile with editable display name and avatar.',
+      'Persistent garment creation, likes, and owner-only deletion.',
+      'Express REST API with MongoDB persistence and JWT-protected writes.'
     ],
     stack:
-      'React • JavaScript (ES6+) • CSS • BEM • Vite • OpenWeatherMap API • Conditional Rendering',
-    cardStack: 'React • JavaScript • API',
+      'React • JavaScript • CSS • Vite • Node.js • Express • MongoDB • JWT • OpenWeatherMap API',
+    cardStack: 'React • Express • MongoDB • JWT',
     images: [
       {
         ...projectImageAssets('wtwr', 'wtwr-home.png'),
@@ -244,7 +245,8 @@ export const projectCards = [
       }
     ],
     liveHref: 'https://mykeram.hollandweather.net/',
-    githubHref: 'https://github.com/MykeRam/se_project_react'
+    githubHref: 'https://github.com/MykeRam/se_project_react',
+    backendHref: 'https://github.com/MykeRam/se_project_express'
   },
   {
     id: 10,
