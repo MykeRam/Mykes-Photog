@@ -19,7 +19,10 @@ Personal portfolio for Michael Ramirez, focused on software engineering work, pr
 - Motion-based entrance and interaction animations with reduced-motion support
 - Keyboard navigation, visible focus states, semantic landmarks, screen-reader announcements, focus management, and modal focus trapping
 
-The featured projects are NextStep, Color Dash, Film Roll Tracker, and NYC Photo Lab Finder. Additional work includes Personal Portfolio, WTWR, Triple Peaks Library, Triple Peaks Coffee Shop, and About Me.
+Featured projects include News Explorer, NextStep, Color Dash, Film Roll Tracker, and NYC Photo Lab Finder. Additional work includes WTWR, Around the U.S., Personal Portfolio, Triple Peaks Library, Triple Peaks Coffee Shop, and About Me.
+
+- **News Explorer** is an approved TripleTen final project that combines keyword news search with JWT-authenticated reading lists. [Live demo](https://news-explorer-mykeram.mooo.com/) · [React frontend](https://github.com/MykeRam/news-explorer-frontend) · [Express and MongoDB backend](https://github.com/MykeRam/news-explorer-backend)
+- **Around the U.S.** is a responsive photo gallery with editable profiles, photo previews, and place cards backed by the TripleTen Around API. [Live demo](https://mykeram.github.io/se_project_aroundtheus/) · [Source](https://github.com/MykeRam/se_project_aroundtheus)
 
 ## Technology
 
