@@ -134,22 +134,22 @@ export const projectCards = [
     name: 'Film Roll Tracker',
     group: 'Featured Projects',
     description:
-      'A full-stack film photography dashboard built with TypeScript and PostgreSQL to track rolls, status, uploads, and analytics in one workflow.',
+      'A film photography dashboard built with React, TypeScript, and Supabase for tracking rolls, development progress, and scan previews.',
     detailDescription: [
-      'Film Roll Tracker turns a niche film-photography workflow into a private dashboard that follows rolls from loading through shooting, development, scanning, and archiving. Users can create, read, update, and delete roll entries while keeping camera, lens, film stock, ISO, status, notes, uploads, and related activity connected in one place.',
-      'The app demonstrates authenticated product thinking through register/login flows, JWT sessions, protected API routes, user-owned roll data, and dashboard analytics. It models the information photographers actually care about and presents it through stats, status counts, camera and film-stock insights, tables, forms, and detail views.',
-      'It also emphasizes user-centered design: the interface is shaped around roll progress, equipment logging, film stock suggestions, notes, uploads, and private account-based tracking. Form validation, required fields, ISO validation, and server-side Zod validation keep the workflow structured and reliable.'
+      'Film Roll Tracker gives photographers a private dashboard for logging rolls from loading through scanning. Users can record their camera, lens, film stock, ISO, and notes, filter rolls by status or equipment, and review activity and usage summaries.',
+      'The React and TypeScript app deployed on GitHub Pages connects directly to Supabase. Supabase Auth handles email and password accounts, and PostgreSQL row-level security limits roll, activity, and scan-preview records to their owners. Scan previews are stored as data URLs in PostgreSQL.',
+      'The repository retains an earlier Express API under server/ for local reference. The deployed frontend uses Supabase for authentication and persistence.'
     ],
     highlights: [
-      'Full CRUD: users can create, read, update, and delete film roll entries.',
-      'Authentication: register/login, JWT sessions, protected API routes, and user-owned roll data.',
-      'Dashboard analytics: roll stats, status counts, camera and film-stock insights, uploads, activity, and overview panels.',
-      'Data modeling: structured entities for users, rolls, uploads, activity, statuses, analytics buckets, and ownership.',
-      'Forms and validation: roll creation/edit forms, required fields, ISO validation, auth forms, and server-side Zod validation.'
+      'Create, edit, and delete film rolls and track progress through four stages from loaded to scanned.',
+      'Email and password accounts through Supabase Auth.',
+      'User-owned PostgreSQL records protected by row-level security.',
+      'Dashboard summaries for roll status, cameras, and film stocks, with per-roll activity and scan previews.',
+      'Film-stock suggestions from The Film API with a local fallback and support for custom entries.'
     ],
     stack:
-      'React • TypeScript • CSS • Vite • Node.js • Express • PostgreSQL • JWT Auth • Zod • bcryptjs • REST API • Responsive Design',
-    cardStack: 'TypeScript • PostgreSQL • SQL • Node.js',
+      'React • TypeScript • CSS • Vite • Supabase Auth • PostgreSQL • Row-Level Security • GitHub Pages',
+    cardStack: 'React • TypeScript • Supabase • PostgreSQL',
     images: [
       {
         ...projectImageAssets('film-roll-tracker', 'landing-film-roll-tracker.png'),
