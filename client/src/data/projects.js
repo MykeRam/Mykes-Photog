@@ -243,6 +243,7 @@ export const projectCards = [
         alt: 'Screenshot of the WTWR clothing recommendation application'
       }
     ],
+    liveHref: 'https://mykeram.hollandweather.net/',
     githubHref: 'https://github.com/MykeRam/se_project_react'
   },
   {

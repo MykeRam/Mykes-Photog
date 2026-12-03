@@ -5,8 +5,13 @@ import './Home.css'
 
 const selectedWork = [
   {
+    name: 'News Explorer',
+    label: 'React news search with saved-article accounts',
+    slug: 'news-explorer'
+  },
+  {
     name: 'NextStep',
-    label: 'Full-stack job application tracker',
+    label: 'TypeScript job tracker with Supabase and PostgreSQL',
     slug: 'nextstep'
   },
   {
