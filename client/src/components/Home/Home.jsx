@@ -83,8 +83,8 @@ export default function Home({ sectionId = 'home', navigate }) {
               </a>
               <a
                 className="home-action home-action--secondary"
-                href={`${import.meta.env.BASE_URL}latest_michael_ramirez_resume.pdf`}
-                download="Michael-Ramirez-Resume.pdf"
+                href={`${import.meta.env.BASE_URL}Michael-Ramirez_Resume.docx`}
+                download="Michael-Ramirez-Resume.docx"
               >
                 Resume
               </a>
